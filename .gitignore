@@ -1,0 +1,16 @@
+# Compiled files
+*.o
+*.out
+micro-db
+
+# macOS
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Debug files
+*.dSYM/
